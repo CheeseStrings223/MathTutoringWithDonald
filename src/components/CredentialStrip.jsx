@@ -1,4 +1,3 @@
-import WaterlooSeal from "./icons/WaterlooSeal";
 import { INK, PAPER, BRICK, DISPLAY_FONT, BODY_FONT } from "../theme";
 
 const STATS = [
@@ -12,19 +11,16 @@ export default function CredentialStrip() {
   return (
     <section id="credentials" className="px-6 md:px-16 py-14" style={{ backgroundColor: PAPER }}>
       <div className="max-w-6xl mx-auto flex flex-col md:flex-row items-start md:items-center gap-10">
-        <div className="flex items-center gap-5 md:pr-10 md:border-r" style={{ borderColor: "#D8CFB8" }}>
-          <WaterlooSeal size={72} />
-          <div style={{ fontFamily: BODY_FONT }}>
-            <p className="font-semibold" style={{ color: INK }}>
-              University of Waterloo
-            </p>
-            <p className="text-sm" style={{ color: "#5C5647" }}>
-              Mathematics undergraduate
-            </p>
-            <p className="text-sm mt-1" style={{ color: "#5C5647" }}>
-              1+ year tutoring students K&ndash;12
-            </p>
-          </div>
+        <div className="md:pr-10 md:border-r pl-4 border-l-4" style={{ borderColor: "#D8CFB8", borderLeftColor: BRICK }}>
+          <p className="font-semibold" style={{ fontFamily: BODY_FONT, color: INK }}>
+            University of Waterloo
+          </p>
+          <p className="text-sm" style={{ fontFamily: BODY_FONT, color: "#5C5647" }}>
+            Mathematics undergraduate
+          </p>
+          <p className="text-sm mt-1" style={{ fontFamily: BODY_FONT, color: "#5C5647" }}>
+            1+ year tutoring students K&ndash;12
+          </p>
         </div>
 
         <dl className="grid grid-cols-2 md:grid-cols-4 gap-x-8 gap-y-6 flex-1">

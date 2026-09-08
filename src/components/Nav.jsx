@@ -5,7 +5,7 @@ export default function Nav() {
   return (
     <header className="w-full flex items-center justify-between px-6 md:px-16 py-5" style={{ backgroundColor: INK }}>
       <span style={{ fontFamily: DISPLAY_FONT, color: CHALK }} className="text-lg font-bold tracking-tight">
-        Donald &mdash; Math Tutor
+        Get Tutored By Donald 
       </span>
       <nav className="hidden md:flex items-center gap-8" style={{ fontFamily: BODY_FONT }}>
         <a href="#services" className="text-sm hover:opacity-70 transition-opacity" style={{ color: CHALK }}>
